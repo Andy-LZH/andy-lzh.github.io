@@ -12,8 +12,7 @@ I'm a first-year PhD student at the University of Colorado Boulder in the Image 
 
 Before coming to Boulder, I earned my bachelor's degree from UC Davis, where I co-founded [RoastPic](https://www.roastpic.com/) with [Prof. William Ristenpart](https://coffeecenter.ucdavis.edu/people/william-ristenpart) and our [wonderful team](https://www.roastpic.com/about-us) at the UC Davis Coffee Center. I also had the chance to work with [Prof. Jiawei Zhang](http://jiaweizhang.net/), who introduced me to research in vision-language models and video quality assessment.
 
-Outside of research, I’m really into coffee and the outdoors. I’m a certified Q Arabica Grader and enjoy exploring specialty coffee around the world. If I haven’t replied in a while, I’m probably somewhere in the mountains.
-
+Outside of research, I spend a lot of time in the mountains. You can find some of my climbs on my [Mountain Project page](https://www.mountainproject.com/user/202053979/zhuoheng-li). Like most climbers, I’m also super into specialty coffee — enough to get certified as a Q Arabica Grader.
 
 ### Publications and Technical Reports
 * **[Accounting for Focus Ambiguity in Visual Questions](https://arxiv.org/abs/2501.02201)**  
