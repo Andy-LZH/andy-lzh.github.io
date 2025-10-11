@@ -8,11 +8,11 @@ redirect_from:
   - /about.html
 ---
 
-I'm a first-year PhD student at the University of Colorado Boulder in the Image and Video Computing Group, advised by [Prof. Danna Gurari](https://dannagurari.colorado.edu/). My research focuses on building vision-language models that understand hierarchical object compositions, with applications in visual grounding and accessibility.
+I'm a second-year PhD student at the University of Colorado Boulder in the Image and Video Computing Group, advised by [Prof. Danna Gurari](https://dannagurari.colorado.edu/). My research focuses on building vision-language models that understand hierarchical object compositions, with applications in visual grounding and accessibility.
 
 Before coming to Boulder, I earned my bachelor's degree from UC Davis, where I co-founded [RoastPic](https://www.roastpic.com/) with [Prof. William Ristenpart](https://coffeecenter.ucdavis.edu/people/william-ristenpart) and our [wonderful team](https://www.roastpic.com/about-us) at the UC Davis Coffee Center. I also had the chance to work with [Prof. Jiawei Zhang](http://jiaweizhang.net/), who introduced me to research in vision-language models and video quality assessment.
 
-Outside of research, I spend a lot of time in the mountains. I keep track of my cool climbs here at [Mountain Project page](https://www.mountainproject.com/user/202053979/zhuoheng-li), and much like climbers' stereotype, I also really enjoy specialty coffee enough to get certified as a [Q Grader](https://database.coffeeinstitute.org/api/s3proxy/get/coffee/files/p39s714sj8/Q%20Certified%20Coffee%20Guidelines%20for%20Q%20Graders%20v2.0%20July%202022%20(1).pdf).
+Outside of research, I’m a climber and specialty coffee enthusiast (certified Q Arabica Grader)—I keep track of my climbs on my [Mountain Project page](https://www.mountainproject.com/user/202053979/zhuoheng-li)
 
 ### Publications and Technical Reports
 * **[Accounting for Focus Ambiguity in Visual Questions](https://arxiv.org/abs/2501.02201)**  
