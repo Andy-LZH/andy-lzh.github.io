@@ -16,12 +16,6 @@ Outside of research, I enjoy climbing, skiing, and specialty coffee (I’m a cer
 
 ---
 
-✅ This version:
-
-* Keeps your professional voice but adds clarity and structure.
-* Highlights key accomplishments (PhD, VizWiz, RoastPic) with impact.
-* Preserves personal tone with smoother flow and polished transitions — ideal for your website or LinkedIn “About” section.
-
 
 ### Publications and Technical Reports
 * **[Accounting for Focus Ambiguity in Visual Questions](https://arxiv.org/abs/2501.02201)**  
