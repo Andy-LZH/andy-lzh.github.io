@@ -8,11 +8,20 @@ redirect_from:
   - /about.html
 ---
 
-I'm a second-year PhD student at the University of Colorado Boulder in the Image and Video Computing Group, advised by [Prof. Danna Gurari](https://dannagurari.colorado.edu/). My research focuses on building vision-language models that understand hierarchical object compositions, with applications in visual grounding and accessibility.
+I'm a second-year PhD student at the University of Colorado Boulder in the Image and Video Computing Group, advised by [Prof. Danna Gurari](https://dannagurari.colorado.edu/). My research focuses on vision-language models that capture hierarchical object compositions for visual grounding and accessibility. I also help organize the [VizWiz Grand Challenge](https://vizwiz.org/), an annual CVPR workshop advancing accessibility research in computer vision.
 
-Before coming to Boulder, I earned my bachelor's degree from UC Davis, where I co-founded [RoastPic](https://www.roastpic.com/) with [Prof. William Ristenpart](https://coffeecenter.ucdavis.edu/people/william-ristenpart) and our [wonderful team](https://www.roastpic.com/about-us) at the UC Davis Coffee Center. I also had the chance to work with [Prof. Jiawei Zhang](http://jiaweizhang.net/), who introduced me to research in vision-language models and video quality assessment.
+Before starting my PhD, I co-founded [RoastPic](https://www.roastpic.com/) with [Prof. William Ristenpart](https://coffeecenter.ucdavis.edu/people/william-ristenpart), a platform that helps coffee companies such as Peet’s and Starbucks evaluate roast profiles through visual analysis. I also worked with [Prof. Jiawei Zhang](http://jiaweizhang.net/) at UC Davis on vision-language modeling and video quality assessment.
 
-Outside of research, I’m a climber and specialty coffee enthusiast (certified Q Arabica Grader)—I keep track of my climbs on my [Mountain Project page](https://www.mountainproject.com/user/202053979/zhuoheng-li)
+Outside of research, I enjoy climbing, skiing, and specialty coffee (I’m a certified Q Arabica Grader). You can find some of my climbs on my [Mountain Project page](https://www.mountainproject.com/user/202053979/zhuoheng-li).
+
+---
+
+✅ This version:
+
+* Keeps your professional voice but adds clarity and structure.
+* Highlights key accomplishments (PhD, VizWiz, RoastPic) with impact.
+* Preserves personal tone with smoother flow and polished transitions — ideal for your website or LinkedIn “About” section.
+
 
 ### Publications and Technical Reports
 * **[Accounting for Focus Ambiguity in Visual Questions](https://arxiv.org/abs/2501.02201)**  
