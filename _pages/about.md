@@ -8,7 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-I'm a second-year PhD student at the University of Colorado Boulder in the Image and Video Computing Group, advised by [Prof. Danna Gurari](https://dannagurari.colorado.edu/). My research focuses on vision-language models that capture hierarchical object compositions for visual grounding and accessibility. I also help organize the [VizWiz Grand Challenge](https://vizwiz.org/), an annual CVPR workshop advancing accessibility research in computer vision.
+I'm a third-year PhD student at the University of Colorado Boulder in the Image and Video Computing Group, advised by [Prof. Danna Gurari](https://dannagurari.colorado.edu/). My research focuses on vision-language models that capture hierarchical object compositions for visual grounding and accessibility. I also help organize the [VizWiz Grand Challenge](https://vizwiz.org/), an annual CVPR workshop advancing accessibility research in computer vision.
+
+Beyond grounding, I'm interested in mechanistic interpretability as a tool for alignment. As a research intern on the Adobe Firefly team, I worked on aligning text-to-image models by looking inside them rather than only at their outputs: how the prompt's text conditioning is represented and routed through the diffusion model, which internal features drive mismatches between the prompt and the generated image, and whether intervening on those features directly can correct them without retraining the model.
 
 Before starting my PhD, I co-founded [RoastPic](https://www.roastpic.com/) with [Prof. William Ristenpart](https://coffeecenter.ucdavis.edu/people/william-ristenpart), a platform that helps coffee companies such as Peet’s and Starbucks evaluate roast profiles through visual analysis. I also worked with [Prof. Jiawei Zhang](http://jiaweizhang.net/) at UC Davis on vision-language modeling and video quality assessment.
 
