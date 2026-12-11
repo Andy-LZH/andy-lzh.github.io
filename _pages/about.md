@@ -18,6 +18,10 @@ Outside of research, I enjoy climbing, skiing, and specialty coffee (I’m a cer
 
 
 ### Publications and Technical Reports
+* **[SPINventory: A Dataset for Subpart Instance Segmentation](https://arxiv.org/abs/2612.15866)**  
+  **Zhuoheng Li**, Danna Gurari  
+  *arXiv Preprint* | [Project Page](https://andy-lzh.github.io/spinventory/)  
+
 * **[Accounting for Focus Ambiguity in Visual Questions](https://arxiv.org/abs/2501.02201)**  
   Chongyan Chen\*, Yu-Yun Tseng\*, **Zhuoheng Li**, Anush Venkatesh, Danna Gurari  
   *ICCV 2025*  
